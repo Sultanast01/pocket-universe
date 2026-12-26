@@ -4,7 +4,7 @@
 
 Most students study by rereading their notes. It feels like learning because the words look familiar, but in the exam they can't explain anything. Pocket Universe turns your own notes into short missions where you have to think: you **predict** what will happen, **see** what really happens, then **explain why** to Pip, a study pet who only knows what you teach it.
 
-▶️ **Demo video:** _paste your YouTube link here_
+▶️ **Demo video:** _[paste your YouTube link here](https://www.youtube.com/watch?v=kxzE5GH3qgY&feature=youtu.be)_
 
 ![Reveal screen: what you guessed, what really happened, Pip's bet and the sentence from your notes](docs/reveal.jpg)
 
